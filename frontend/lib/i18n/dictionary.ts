@@ -245,6 +245,12 @@ const EN_BASE: Record<string, string> = {
     'Ask only about trademarks, patents and the status of your procedures.',
   'Consulte solamente sobre cartas, escritos oficiales e información pública por escrito.':
     'Ask only about letters, official filings and public information in writing.',
+  'Recepción de documentos administrativos como cartas, oficios y resoluciones (no incluye procesos de marcas ni patentes).':
+    'Reception of administrative documents such as letters, official notes and resolutions (does not include trademark or patent procedures).',
+  'Horario de atención': 'Opening hours',
+  'Mañana: lunes a viernes, 09:00 a 14:00.': 'Morning: Monday to Friday, 09:00 to 14:00.',
+  'Tarde: lunes a jueves, 15:00 a 16:30.': 'Afternoon: Monday to Thursday, 15:00 to 16:30.',
+  'Viernes tarde: 15:00 a 15:30.': 'Friday afternoon: 15:00 to 15:30.',
   'Atención presencial: lunes a viernes de 09:00 a 14:00 hrs.':
     'In-person service: Monday to Friday, 09:00 to 14:00.',
   'Atención telefónica: lunes a jueves de 09:00 a 18:00 y viernes de 09:00 a 17:00.':
