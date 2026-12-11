@@ -199,7 +199,7 @@ export function FooterINAPI() {
           </h2>
           <p className={leadClass}>
             {tx(
-              'Consulte solamente sobre cartas y oficios.',
+              'Recepción de documentos administrativos como cartas, oficios y resoluciones (no incluye procesos de marcas ni patentes).',
             )}
           </p>
           <ul className="space-y-gob-3">
@@ -212,6 +212,16 @@ export function FooterINAPI() {
               <a href="mailto:oficinadepartes@inapi.cl" className={linkClass}>
                 oficinadepartes@inapi.cl
               </a>
+            </li>
+            <li>
+              <p className={`font-medium text-gob-text-inverse/90 ${bodyClass}`}>
+                {tx('Horario de atención')}
+              </p>
+              <ul className={`mt-gob-1 space-y-1 ${bodyClass}`}>
+                <li>{tx('Mañana: lunes a viernes, 09:00 a 14:00.')}</li>
+                <li>{tx('Tarde: lunes a jueves, 15:00 a 16:30.')}</li>
+                <li>{tx('Viernes tarde: 15:00 a 15:30.')}</li>
+              </ul>
             </li>
           </ul>
         </section>
