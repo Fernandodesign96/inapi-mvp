@@ -15,21 +15,15 @@ type Acceso = {
 }
 
 const ACCESOS: Acceso[] = [
-  { label: 'Atajos del Teclado', href: 'https://www.inapi.cl/atajos-del-teclado', external: true },
-  {
-    label: 'Descarga de Visualizadores',
-    href: 'https://www.inapi.cl/descarga-de-visualizadores',
-    external: true,
-  },
+  { label: 'Mapa de sitio', href: 'https://www.inapi.cl/mapa-del-sitio', external: true },
+  { label: 'Política de privacidad', href: PRIVACY_PDF, external: true },
   { label: 'Glosario', href: '/glosario' },
-  { label: 'Mapa del Sitio', href: 'https://www.inapi.cl/mapa-del-sitio', external: true },
+  { label: 'Accesibilidad', href: 'https://www.inapi.cl/accesibilidad', external: true },
   {
-    label: 'Uso de los Contenidos de este Sitio',
+    label: 'Uso de los contenidos de este sitio',
     href: 'https://www.inapi.cl/uso-de-los-contenidos-de-este-sitio',
     external: true,
   },
-  { label: 'Accesibilidad', href: 'https://www.inapi.cl/accesibilidad', external: true },
-  { label: 'Política de privacidad', href: PRIVACY_PDF, external: true },
 ]
 
 const SOCIAL_LINKS = [
@@ -164,17 +158,18 @@ export function FooterINAPI() {
             {tx('Atención al usuario')}
           </h2>
           <p className={leadClass}>
-            {tx('Consulte solamente sobre marcas, patentes y estados de sus trámites.')}
+            {tx('Consulte sobre marcas, patentes y estados de sus trámites.')}
           </p>
           <ul className="space-y-gob-3">
             <li>
-              <a href="tel:+56228870400" className={linkClass}>
-                (+562) 2 887 0400
-              </a>
+              <span className={bodyClass}>
+                {tx('Call Center:')}{' '}
+                <a href="tel:+56228870400" className={linkClass}>
+                  (+562) 2 887 0400
+                </a>
+              </span>
               <span className={`mt-gob-1 block ${bodyClass}`}>
-                {tx(
-                  'Atención telefónica: lunes a jueves de 09:00 a 18:00 y viernes de 09:00 a 17:00.',
-                )}
+                {tx('Lunes a jueves de 09:00 a 18:00 y viernes de 09:00 a 17:00.')}
               </span>
             </li>
             <li>
@@ -184,7 +179,7 @@ export function FooterINAPI() {
             </li>
             <li>
               <Link href="/contacto/siac" className={linkClass}>
-                {tx('Formulario de contacto web (SIAC)')}
+                {tx('Formulario web')}
               </Link>
             </li>
             <li className={bodyClass}>
