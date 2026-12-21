@@ -224,6 +224,7 @@ const EN_BASE: Record<string, string> = {
   'Formulario de contacto': 'Contact form',
   'Formulario de contacto (SIAC)': 'Contact form (SIAC)',
   'Formulario de contacto web (SIAC)': 'Online contact form (SIAC)',
+  'Formulario web': 'Web form',
   'Facebook de INAPI': 'INAPI on Facebook',
   'INAPI en X (Twitter)': 'INAPI on X (Twitter)',
   'Instagram de INAPI': 'INAPI on Instagram',
@@ -233,9 +234,13 @@ const EN_BASE: Record<string, string> = {
   'Glosario de propiedad industrial': 'Industrial property glossary',
   'Política de privacidad': 'Privacy policy',
   'Atajos del Teclado': 'Keyboard shortcuts',
+  'Atajos de teclado': 'Keyboard shortcuts',
   'Descarga de Visualizadores': 'Download viewers',
+  'Descarga de visualizadores': 'Download viewers',
   'Mapa del Sitio': 'Site map',
+  'Mapa de sitio': 'Site map',
   'Uso de los Contenidos de este Sitio': 'Use of this site’s content',
+  'Uso de los contenidos de este sitio': 'Use of this site’s content',
   Accesibilidad: 'Accessibility',
   'Instituto Nacional de Propiedad Industrial (INAPI)':
     'National Institute of Industrial Property (INAPI)',
@@ -243,6 +248,8 @@ const EN_BASE: Record<string, string> = {
     'INAPI — Ministry of the Economy, Development and Tourism, Government of Chile',
   'Consulte solamente sobre marcas, patentes y estados de sus trámites.':
     'Ask only about trademarks, patents and the status of your procedures.',
+  'Consulte sobre marcas, patentes y estados de sus trámites.':
+    'Ask about trademarks, patents and the status of your procedures.',
   'Consulte solamente sobre cartas, escritos oficiales e información pública por escrito.':
     'Ask only about letters, official filings and public information in writing.',
   'Recepción de documentos administrativos como cartas, oficios y resoluciones (no incluye procesos de marcas ni patentes).':
@@ -255,6 +262,11 @@ const EN_BASE: Record<string, string> = {
     'In-person service: Monday to Friday, 09:00 to 14:00.',
   'Atención telefónica: lunes a jueves de 09:00 a 18:00 y viernes de 09:00 a 17:00.':
     'Phone service: Monday to Thursday, 09:00 to 18:00, and Friday, 09:00 to 17:00.',
+  'Call Center:': 'Call Center:',
+  'Call Center: lunes a jueves de 09:00 a 18:00 y viernes de 09:00 a 17:00.':
+    'Call Center: Monday to Thursday, 09:00 to 18:00, and Friday, 09:00 to 17:00.',
+  'Lunes a jueves de 09:00 a 18:00 y viernes de 09:00 a 17:00.':
+    'Monday to Thursday, 09:00 to 18:00, and Friday, 09:00 to 17:00.',
   '©2026 INAPI. Todos los derechos reservados': '©2026 INAPI. All rights reserved',
   'Actualizado: 9 de diciembre de 2026': 'Updated: 9 December 2026',
   'Última actualización: 09-10-2026': 'Last updated: 09-10-2026',
@@ -267,9 +279,14 @@ const EN_BASE: Record<string, string> = {
   'Instagram de INAPI (abre en una pestaña nueva)': 'INAPI on Instagram (opens in a new tab)',
   'LinkedIn de INAPI (abre en una pestaña nueva)': 'INAPI on LinkedIn (opens in a new tab)',
   'Atajos del Teclado (abre inapi.cl)': 'Keyboard shortcuts (opens inapi.cl)',
+  'Atajos de teclado (abre inapi.cl)': 'Keyboard shortcuts (opens inapi.cl)',
   'Descarga de Visualizadores (abre inapi.cl)': 'Download viewers (opens inapi.cl)',
+  'Descarga de visualizadores (abre inapi.cl)': 'Download viewers (opens inapi.cl)',
   'Mapa del Sitio (abre inapi.cl)': 'Site map (opens inapi.cl)',
+  'Mapa de sitio (abre inapi.cl)': 'Site map (opens inapi.cl)',
   'Uso de los Contenidos de este Sitio (abre inapi.cl)':
+    'Use of this site’s content (opens inapi.cl)',
+  'Uso de los contenidos de este sitio (abre inapi.cl)':
     'Use of this site’s content (opens inapi.cl)',
   'Accesibilidad (abre inapi.cl)': 'Accessibility (opens inapi.cl)',
   'Política de privacidad (abre inapi.cl)': 'Privacy policy (opens inapi.cl)',
